@@ -1,0 +1,6 @@
+{
+  "name": "SleekCraft Modular Kitchens",
+  "description": "High-end modular kitchen and smart interior design e-commerce and business platform with interactive product customization, quote builder, store locator, pricing plans, and full company profile.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
